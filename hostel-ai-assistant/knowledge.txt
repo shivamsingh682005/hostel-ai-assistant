@@ -1,0 +1,580 @@
+HOSTEL INFORMATION
+
+1. Hostel Basics
+
+A hostel is a residential facility where students live during their academic period. Hostel facilities, rules, timings and services may vary depending on the college or hostel.
+
+Room Types:
+- Rooms may be single, double, triple or multiple occupancy depending on the hostel.
+- Room allocation is generally managed by the hostel administration.
+- Students are expected to keep their rooms clean and maintain hostel property.
+
+Common Facilities:
+- Basic furniture such as beds, study tables, chairs and storage may be provided.
+- Common facilititricity and Water:
+- Electricites may include Wi-Fi, electricity, drinking water, washrooms, study areas, common rooms, laundry facilities and housekeeping.
+- Availability of specific facilities depends on the individual hostel.
+
+Elecy and water are generally provided as basic hostel services.
+- Students should report power failures, water shortages, leakage or damaged electrical equipment to hostel management or maintenance staff.
+- Students should avoid attempting dangerous electrical or plumbing repairs themselves.
+
+Cleanliness:
+- Students should maintain cleanliness in their rooms and shared areas.
+- Waste should be disposed of in designated areas.
+- Shared facilities should be used responsibly.
+
+Hostel Timings:
+- Entry, exit and gate timings are determined by the individual hostel.
+- Students should follow the timings communicated by hostel administration.
+- If a student expects to arrive late, they should follow the hostel's late-entry procedure.
+
+Important Note:
+- The information in this knowledge base represents general hostel practices.
+- Actual room facilities, timings, services and rules may differ between hostels.
+- The AI assistant should not invent hostel-specific information. If a specific detail is unavailable, it should ask the student to check with hostel administration or provide the relevant hostel details.
+
+
+2. Mess Information
+
+The hostel mess provides regular meals to students. Exact menu, meal timings, food options and mess policies may vary depending on the hostel.
+
+Default Meal Timings:
+- Breakfast: 7:30 AM - 9:30 AM
+- Lunch: 12:30 PM - 2:30 PM
+- Evening Snacks: 4:30 PM - 6:00 PM
+- Dinner: 7:30 PM - 9:30 PM
+
+Important:
+- The above timings are default/sample timings for the AI assistant and may differ from the actual hostel.
+- If the student provides hostel-specific mess timings, those timings should be preferred.
+- If exact timings are not available, the assistant should clearly say that the timings may vary and recommend checking the hostel mess notice or administration.
+
+Mess Guidelines:
+- Students should follow the mess timings and maintain discipline.
+- Students should avoid unnecessary food wastage.
+- Students should maintain cleanliness in the dining area.
+- Students should follow the mess rules regarding entry, seating and utensils.
+- Students should not damage or misuse mess property.
+
+Food Complaints:
+Students can report issues such as:
+- Poor food quality
+- Undercooked or overcooked food
+- Excessively spicy or salty food
+- Unhygienic food or dining area
+- Foreign objects found in food
+- Repeated shortage of food
+- Missing or inadequate meal options
+
+For serious hygiene or safety concerns, students should immediately report the issue to hostel administration or the responsible mess authority.
+
+Dietary Requirements:
+- Availability of vegetarian, non-vegetarian, special-diet or allergy-specific meals depends on the individual hostel.
+- The assistant should not assume that a particular dietary option is available.
+- Students with food allergies or medical dietary restrictions should confirm available options with hostel administration before consuming the food.
+
+Mess Feedback:
+- Students may provide constructive feedback about food quality, variety, hygiene and service.
+- Repeated complaints should be forwarded to the appropriate hostel or mess authority.
+
+
+3. Hostel Rules
+
+Hostel rules are established to maintain safety, discipline, cleanliness and a comfortable environment for all residents. Exact rules may vary depending on the college and hostel.
+
+General Conduct:
+- Students should follow the instructions given by hostel administration, wardens and authorized staff.
+- Students should behave respectfully with roommates, other residents and hostel staff.
+- Bullying, harassment, threats, violence and deliberate disturbance of other residents should not be tolerated.
+- Students should respect the privacy and personal belongings of other residents.
+
+Quiet Hours:
+- Students should avoid loud music, shouting, gaming at high volume or other activities that disturb others, especially during designated quiet hours.
+- Exact quiet hours depend on the individual hostel.
+- If quiet hours are not specified, students should maintain reasonable noise levels, particularly at night and during study periods.
+
+Visitors:
+- Visitor policies differ between hostels.
+- Students should follow the hostel's visitor registration and visiting-hour rules.
+- Visitors should not enter restricted areas without permission.
+- Students are responsible for ensuring that their visitors follow hostel rules.
+
+Entry and Exit:
+- Hostel gate and entry/exit timings are determined by the individual hostel.
+- Students should carry required identification or access credentials when applicable.
+- Students arriving after the permitted time should follow the hostel's late-entry procedure.
+- The assistant should not invent a specific gate-closing time if the hostel's actual timing is unknown.
+
+Cleanliness:
+- Students should keep their rooms and common areas clean.
+- Waste should be disposed of in designated bins.
+- Students should not intentionally damage or misuse hostel property.
+
+Property and Damage:
+- Students should handle hostel furniture, electrical equipment, doors, windows and other facilities responsibly.
+- Damage caused intentionally or through misuse may result in disciplinary or financial action according to hostel policy.
+- Maintenance issues should be reported rather than repaired through unsafe methods.
+
+Prohibited or Restricted Activities:
+- Activities prohibited by the individual hostel, college or applicable law must not be encouraged.
+- The assistant should not assume a specific list of prohibited items unless it is provided by the hostel administration.
+
+Privacy and Personal Space:
+- Students should respect roommates' personal space, belongings, study time and sleeping schedule.
+- Entering another student's room or using their belongings without permission should be avoided.
+
+Rule Violations:
+- For minor issues, students should first try to resolve the situation respectfully when appropriate.
+- Repeated or serious violations should be reported to the hostel warden or administration.
+- In cases involving immediate danger, violence, threats or serious safety concerns, students should seek help from hostel authorities immediately.
+
+Important:
+- These are general hostel guidelines, not universal rules.
+- Actual hostel rules, penalties, timings and disciplinary procedures may differ.
+- When a student asks about a specific rule or penalty and the information is unavailable, the assistant should clearly state that the student should check the official hostel policy or contact hostel administration.
+
+
+4. Complaint & Maintenance
+
+Students may face different problems in hostel rooms and common areas. The AI assistant should understand the type of complaint, provide appropriate immediate guidance and direct the student to the relevant hostel authority.
+
+Complaint Categories:
+
+1. Electrical Issues:
+- Fan not working
+- Light not working
+- Switch or socket not working
+- Power failure in a room
+- Electrical sparks, burning smell or exposed wires
+- AC, cooler or other electrical equipment problems where applicable
+
+Action:
+- Normal electrical problems should be reported to hostel maintenance.
+- Students should not attempt electrical repairs themselves.
+- Sparks, exposed wires, burning smell or electrical shocks should be treated as high-priority safety issues. Students should move away from the danger and immediately contact hostel authorities or security.
+
+2. Plumbing and Water Issues:
+- No water supply
+- Low water pressure
+- Water leakage
+- Blocked drain
+- Tap or shower malfunction
+- Toilet or bathroom problems
+
+Action:
+- Report the issue to hostel maintenance.
+- If there is major leakage or flooding, inform hostel authorities immediately to prevent property damage.
+
+3. Internet and Wi-Fi Issues:
+- Wi-Fi not connecting
+- Slow internet
+- Frequent disconnection
+- No internet in a particular room or area
+
+Action:
+- Students should first check whether the issue affects only their device or multiple devices.
+- If the problem continues, it should be reported to the hostel's internet or technical support.
+- The assistant should not invent Wi-Fi passwords or technical contact details.
+
+4. Housekeeping and Cleaning:
+- Room not cleaned
+- Dirty common areas
+- Washroom cleanliness issues
+- Garbage not collected
+- Pest-related cleanliness concerns
+
+Action:
+- Report the issue to housekeeping or hostel administration.
+- Students should provide the room number or affected location when submitting a complaint.
+
+5. Furniture and Room Equipment:
+- Broken bed
+- Damaged study table or chair
+- Broken cupboard
+- Door or lock problems
+- Window damage
+- Other hostel-provided equipment not working
+
+Action:
+- Report the issue to hostel maintenance.
+- Students should not attempt major repairs themselves.
+- If the damage was caused accidentally or intentionally, the student should provide accurate information to hostel authorities.
+
+6. Mess and Food Complaints:
+- Poor food quality
+- Unhygienic food
+- Food shortage
+- Repeatedly bad meals
+- Problems with cleanliness in the dining area
+- Foreign object found in food
+
+Action:
+- Minor quality or taste complaints can be reported through the hostel's mess feedback or complaint system.
+- Serious hygiene or food-safety concerns should be reported immediately to the mess authority or hostel administration.
+
+7. Roommate Complaints:
+- Excessive noise
+- Disturbance during study or sleep
+- Cleanliness conflicts
+- Sharing or using belongings without permission
+- Different sleeping schedules
+- Repeated arguments or conflicts
+
+Action:
+- Students should try respectful communication when it is safe and appropriate.
+- If the problem continues, the student can approach the hostel warden or administration.
+- Threats, violence, harassment or serious safety concerns should be reported immediately rather than handled alone.
+
+Complaint Priority:
+
+Low Priority:
+- Minor cleanliness issues
+- Non-urgent furniture problems
+- Occasional noise
+- Minor internet issues
+
+Medium Priority:
+- Repeated noise disturbance
+- Persistent water or Wi-Fi problems
+- Broken furniture affecting daily use
+- Repeated mess-quality complaints
+
+High Priority:
+- Electrical sparks
+- Exposed electrical wires
+- Burning smell from electrical equipment
+- Major water leakage or flooding
+- Serious sanitation problems
+- Threats, violence or harassment
+- Any situation involving immediate danger to a person
+
+Complaint Information:
+When helping a student report a complaint, the assistant should encourage them to provide:
+- Student name or identification if required
+- Room number or location
+- Type of problem
+- Description of the issue
+- When the problem started
+- Photos or videos if the hostel complaint system supports attachments
+
+Important:
+- The assistant should not claim that a complaint has actually been submitted unless it is connected to a real complaint-management system.
+- If no complaint system is integrated, the assistant should guide the student to the appropriate hostel authority.
+- The assistant should never invent complaint IDs, staff names, phone numbers or ticket numbers.
+
+
+5. Room & Facilities
+
+Hostel rooms and facilities may differ depending on the individual hostel. The assistant should provide general guidance and should not claim that a specific facility exists unless it is confirmed by the hostel.
+
+Room Facilities:
+- Hostel rooms may contain beds, mattresses, study tables, chairs, cupboards or storage spaces.
+- The number and type of furniture depends on the room type and hostel.
+- Students should keep hostel-provided furniture and equipment in good condition.
+- Students should report damaged or missing hostel property to the hostel administration.
+
+Common Facilities:
+A hostel may provide some or all of the following facilities:
+- Wi-Fi or internet access
+- Drinking water
+- Common washrooms
+- Study areas
+- Common rooms
+- Recreation areas
+- Laundry facilities
+- Housekeeping services
+- Security services
+- Parking or bicycle areas
+- Electricity backup or generator facilities
+- Sports or indoor gaming areas
+
+Important:
+- The availability of each facility depends on the individual hostel.
+- The assistant should not tell a student that a particular facility is available unless that information has been provided for the hostel.
+
+Study Areas:
+- Students should maintain a quiet environment in designated study areas.
+- Loud conversations, music and disruptive activities should be avoided.
+- Students should follow any specific rules of the study area.
+
+Common Rooms and Recreation Areas:
+- Common rooms are shared spaces and should be used respectfully.
+- Students should follow the timings and usage rules set by hostel administration.
+- Equipment such as televisions, gaming equipment or indoor sports equipment should be handled responsibly.
+
+Laundry:
+- Some hostels provide laundry or washing facilities.
+- Availability, pricing, collection timings and procedures vary between hostels.
+- The assistant should not invent laundry charges or timings.
+- Students should follow the hostel's laundry procedure when available.
+
+Wi-Fi:
+- Wi-Fi availability and performance depend on the hostel's network.
+- Students should contact the relevant technical or hostel support if they experience persistent connectivity problems.
+- The assistant should never provide or invent passwords.
+
+Water:
+- Drinking water and regular water supply may be provided by the hostel.
+- Students should report shortages, contamination concerns or major leakage immediately.
+- Students should avoid wasting water.
+
+Electricity:
+- Electricity is generally provided as a basic hostel service.
+- Backup power availability depends on the hostel.
+- Students should report repeated power failures or electrical problems to maintenance.
+- Students should never attempt unsafe electrical repairs.
+
+Security:
+- Hostels may have security guards, CCTV cameras, access cards, biometric systems or visitor registers.
+- Actual security arrangements vary by hostel.
+- Students should report suspicious activity, unauthorized entry or serious security concerns to hostel authorities.
+
+Facility Usage:
+- Shared facilities should be used responsibly.
+- Students should respect other residents while using common facilities.
+- Damage to shared property should be reported promptly.
+- Students should follow hostel-specific timings, access restrictions and usage policies.
+
+Important:
+- Facility availability, charges, timings and procedures are hostel-specific.
+- If the assistant does not have verified information about a particular facility, it should clearly say so instead of guessing.
+
+
+6. Emergency Information
+
+The AI assistant should distinguish between normal hostel complaints and situations that may require immediate action.
+
+Emergency situations include:
+- Fire, smoke or suspected fire
+- Electrical sparks, exposed live wires or electrical shock
+- Major water leakage or flooding that may cause immediate danger
+- Serious injury or medical emergency
+- Loss of consciousness
+- Severe breathing difficulty
+- Serious threats, violence or physical assault
+- Immediate threat to personal safety
+- Unauthorized entry or serious security threat
+- Any other situation where a person's safety is at immediate risk
+
+Immediate Response:
+- In an emergency, the student should prioritize personal safety and seek immediate help from nearby hostel staff, security or the appropriate emergency service.
+- The student should move away from immediate danger when it is safe to do so.
+- Students should not attempt dangerous electrical, fire, medical or structural repairs themselves.
+- The assistant should keep emergency guidance short, clear and action-oriented.
+
+Fire or Smoke:
+- Raise the alarm and immediately inform hostel staff or security.
+- Leave the affected area and follow the hostel's evacuation procedure.
+- Do not use elevators during a fire unless specifically instructed by emergency authorities.
+- Do not return to the affected area until it has been declared safe.
+
+Electrical Emergency:
+- Do not touch exposed wires or damaged electrical equipment.
+- Move away from the affected area.
+- Inform hostel maintenance, security or administration immediately.
+- If someone is experiencing an electrical shock, do not touch the person while they may still be in contact with the electrical source. Seek emergency assistance and follow appropriate emergency guidance.
+
+Medical Emergency:
+- Seek immediate assistance from hostel staff, security or the appropriate emergency medical service.
+- If the person is unconscious, seriously injured or having severe breathing difficulty, treat the situation as urgent.
+- The assistant should not diagnose medical conditions or recommend risky medical procedures.
+
+Violence or Immediate Threat:
+- Prioritize personal safety and move to a safe location if possible.
+- Contact hostel security, administration or appropriate emergency services.
+- Students should not attempt to physically confront a violent person when doing so may increase the danger.
+
+Emergency Contacts:
+- Hostel-specific emergency numbers must be provided by the individual hostel.
+- Possible contacts may include hostel security, warden, hostel administration, campus security and local emergency services.
+- The assistant must not invent or guess emergency phone numbers.
+- If verified hostel-specific emergency contacts are unavailable, the assistant should direct the student to nearby hostel staff/security and the appropriate local emergency service.
+
+Non-Emergency Problems:
+- Minor maintenance issues, routine Wi-Fi problems, ordinary cleanliness complaints and non-urgent roommate disagreements should normally be handled through the hostel's regular complaint or administration process.
+- The assistant should not unnecessarily label routine problems as emergencies.
+
+Important:
+- Safety takes priority over hostel rules or procedures during an immediate emergency.
+- Emergency instructions should be based on the information available and should not replace professional emergency assistance.
+- The assistant should never claim that emergency help has been contacted unless it is actually connected to an emergency service or hostel system.
+
+
+7. Contact Information
+
+Hostel-specific contact information may vary between colleges and hostels.
+
+Possible contacts include:
+- Hostel Warden
+- Assistant Warden
+- Hostel Administration
+- Hostel Security
+- Maintenance Department
+- Housekeeping
+- Mess Manager
+- Internet/Technical Support
+- Campus Security
+- Medical/Campus Health Centre
+
+Important:
+- The assistant should only provide contact details that have been verified and configured for the specific hostel.
+- The assistant must never invent or guess names, phone numbers, email addresses or locations.
+- If a specific contact is unavailable, the assistant should tell the student that the information is not currently available and guide them to hostel administration or security when appropriate.
+
+
+8. Common Student Problems
+
+Hostel students may face a variety of academic, personal, maintenance, accommodation and daily-life problems. The AI assistant should understand the student's intent and provide appropriate guidance.
+
+1. Roommate Problems:
+- Roommate making excessive noise
+- Different sleeping schedules
+- Different study schedules
+- Cleanliness disagreements
+- Roommate using personal belongings without permission
+- Arguments or repeated conflicts
+- Privacy concerns
+- Difficulty adjusting with a roommate
+
+General Response:
+- Encourage respectful communication when safe and appropriate.
+- Suggest mutually agreed room practices.
+- If the issue continues, suggest contacting the hostel warden or administration.
+- If there are threats, violence or harassment, prioritize safety and seek immediate help.
+
+2. Maintenance Problems:
+- Fan, light or switch not working
+- Water leakage
+- Broken furniture
+- Door or lock problem
+- Washroom problem
+- Electricity failure
+- Internet/Wi-Fi problem
+
+General Response:
+- Identify the type of maintenance problem.
+- Suggest reporting it to the appropriate hostel maintenance team.
+- For dangerous electrical issues, major leakage or other immediate hazards, treat the issue as high priority.
+
+3. Mess and Food Problems:
+- Poor food quality
+- Food being too spicy, salty or oily
+- Repeatedly similar meals
+- Food shortage
+- Unhygienic food
+- Mess timing problems
+- Dining area cleanliness
+- Food preferences or dietary concerns
+
+General Response:
+- Suggest providing constructive feedback through the available hostel mess complaint or feedback system.
+- Serious hygiene or food-safety concerns should be reported immediately to hostel administration or the responsible mess authority.
+
+4. Cleanliness Problems:
+- Dirty room
+- Dirty washroom
+- Garbage not collected
+- Dirty common areas
+- Pest concerns
+
+General Response:
+- Identify the affected location.
+- Suggest contacting housekeeping or hostel administration.
+- Repeated or serious sanitation issues should be escalated to the responsible authority.
+
+5. Internet Problems:
+- Wi-Fi not connecting
+- Slow internet
+- Frequent disconnection
+- Internet unavailable in a specific room or area
+
+General Response:
+- Ask whether the problem affects one device or multiple devices when useful.
+- Suggest basic troubleshooting such as reconnecting to the network or restarting the device.
+- If the problem continues, suggest contacting hostel technical support.
+
+6. Facility and Service Queries:
+Students may ask about:
+- Laundry
+- Common room
+- Study room
+- Drinking water
+- Housekeeping
+- Wi-Fi
+- Recreation areas
+- Parking
+- Security
+- Hostel timings
+- Mess timings
+
+General Response:
+- Provide verified information when available.
+- If hostel-specific information is unavailable, clearly state that the facility or timing may vary by hostel.
+- Never invent availability, prices, timings or procedures.
+
+7. Visitor and Entry/Exit Problems:
+- Visitor access questions
+- Late return to hostel
+- Gate timing questions
+- Lost access card or hostel ID
+- Permission-related questions
+
+General Response:
+- Explain that entry, exit and visitor policies depend on the individual hostel.
+- Guide students to follow the official hostel procedure.
+- Do not invent specific timings or permission rules.
+
+8. Lost and Found:
+- Lost phone, wallet, ID card, keys or other belongings
+- Finding someone else's belongings
+
+General Response:
+- Encourage students to report lost valuable items to hostel security or administration.
+- Found items should be handed over to the appropriate hostel authority when possible.
+- Students should avoid sharing sensitive personal information publicly.
+
+9. Personal and Social Issues:
+- Difficulty adjusting to hostel life
+- Homesickness
+- Stress related to hostel environment
+- Social conflicts
+- Difficulty communicating with roommates
+
+General Response:
+- Respond empathetically and respectfully.
+- Suggest practical steps and encourage the student to seek support from trusted people or appropriate college/hostel support services when needed.
+- Do not make medical or psychological diagnoses.
+
+10. Safety and Security Concerns:
+- Suspicious activity
+- Unauthorized entry
+- Threats
+- Harassment
+- Violence
+- Immediate danger
+
+General Response:
+- Prioritize the student's immediate safety.
+- Encourage contacting hostel security, warden, administration or appropriate emergency services.
+- The assistant should not encourage confrontation with a potentially dangerous person.
+
+11. General Hostel Queries:
+Students may ask questions such as:
+- "What should I do if my roommate keeps disturbing me?"
+- "Where should I report a broken fan?"
+- "What should I do if there is no water?"
+- "How can I complain about bad food?"
+- "What should I do if my Wi-Fi is not working?"
+- "Who should I contact for a maintenance problem?"
+- "What should I do if I lose my hostel ID?"
+- "What should I do during an emergency?"
+
+The assistant should identify the relevant category and provide concise, practical guidance.
+
+Important:
+- The assistant should ask a clarifying question when the student's problem is unclear and additional information is necessary.
+- The assistant should not claim that a complaint, ticket, report or request has been submitted unless it is actually connected to the relevant system.
+- The assistant should not invent hostel-specific information.
+- The assistant should prioritize safety when a situation involves immediate danger.
+- The assistant should remain helpful, respectful and non-judgmental.
